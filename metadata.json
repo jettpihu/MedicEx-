@@ -1,0 +1,5 @@
+{
+  "name": "MedicEx",
+  "description": "Your friendly medical image analysis assistant. Upload X-rays, CTs, or skin lesion photos for pattern analysis.",
+  "requestFramePermissions": []
+}
